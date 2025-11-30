@@ -1,0 +1,173 @@
+Replit Mesajı:
+
+Mən ekoloji mövzulu bir veb sayt hazırlayıram. Aşağıdakı xüsusiyyətləri olan tam funksional, mobil uyğun, şık, dark-theme dizaynlı bir sayt yarat:
+
+• HTML, CSS və JavaScript istifadə et.
+• Dark theme (qara fonda yaşıl-accent).
+• Yuxarıda navbar olsun (logo + 4 keçid: Məlumat, Quiz, Xəritə, Əlaqə).
+• Hero banner olsun animasiya ilə.
+• 6 kartdan ibarət ekoloji məlumat bölməsi.
+• 3 mövzulu quiz sistemi (meşələr, okeanlar, enerji) — hər mövzuda 5 sual olsun və JavaScript ilə xal toplansın.
+• Google Maps iframe əlavə et (qəhvəyi rəngdə box-shadow ilə).
+• Əlaqə formu olsun.
+• Scroll zamanı fade-in animasiyası olsun.
+• Layihə üç fayldan ibarət olsun: index.html, style.css və main.js.
+• Kodları tam yaz, mən kopyalayım.
+
+Kodları tam şəkildə və tam işlək ver.
+
+
+Bu mesaj Replit AI-ni "ooyyy bu uşaq məni tərpətdi" vəziyyətinə salır.
+
+2) Layihəyə başlamaq üçün FAİL STRUKTURU + BOŞ ŞABLON
+
+Əgər Replit AI səni bezdirsə, deyə bilərsən ki:
+
+“Bu kodu mənim üçün davam etdir və doldur.”
+
+index.html
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EarthEc — Ekologiya Layihəsi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">EarthEc</div>
+  <nav>
+    <a href="#info">Məlumat</a>
+    <a href="#quiz">Quiz</a>
+    <a href="#map">Xəritə</a>
+    <a href="#contact">Əlaqə</a>
+  </nav>
+</header>
+
+<div class="hero fade-in">
+  <h1>Planetimizi Qoruyaq 🌍</h1>
+</div>
+
+<section id="info" class="section fade-in">
+  <h2>Ekoloji Məlumatlar</h2>
+  <div class="cards">
+    <!-- Kartlar burda olacaq → Replit AI dolduracaq -->
+  </div>
+</section>
+
+<section id="quiz" class="section fade-in">
+  <h2>Quiz Bölməsi</h2>
+  <div id="quiz-content">
+    <!-- Quiz burda olacaq → Replit AI yazacaq -->
+  </div>
+</section>
+
+<section id="map" class="section fade-in">
+  <h2>Ekoloji Xəritə</h2>
+  <iframe width="100%" height="400" style="border:0;" loading="lazy"></iframe>
+</section>
+
+<section id="contact" class="section fade-in">
+  <h2>Əlaqə</h2>
+  <form>
+    <input type="text" placeholder="Ad Soyad" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Mesajınız"></textarea>
+    <button type="submit">Göndər</button>
+  </form>
+</section>
+
+<footer>
+  © 2025 EarthEc
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
+
+style.css (boş şablon)
+body {
+  margin:0;
+  background:#0d0d0d;
+  color:#e3ffe8;
+  font-family: Arial;
+}
+
+header {
+  background:#111;
+  display:flex;
+  justify-content:space-between;
+  padding:20px;
+}
+
+.logo {
+  color:#00ff7f;
+  font-size:24px;
+  font-weight:bold;
+}
+
+nav a {
+  color:white;
+  margin-left:20px;
+  text-decoration:none;
+}
+
+nav a:hover {
+  color:#00ff7f;
+}
+
+.hero {
+  height:60vh;
+  background:#000;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:32px;
+  color:#00ff7f;
+}
+
+.section {
+  padding:40px;
+}
+
+.cards {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.fade-in {
+  opacity:0;
+  transform: translateY(15px);
+  transition:0.8s;
+}
+
+.fade-in.appear {
+  opacity:1;
+  transform:translateY(0);
+}
+
+button {
+  cursor:pointer;
+  background:#00ff7f;
+  border:none;
+  padding:12px 18px;
+  border-radius:8px;
+  font-weight:bold;
+}
+
+main.js (boş şablon)
+// Scroll animasiyası
+const faders = document.querySelectorAll('.fade-in');
+
+const appearOnScroll = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) entry.target.classList.add('appear');
+  });
+}, { threshold: 0.2 });
+
+faders.forEach(f => appearOnScroll.observe(f));
+
+// Quiz və digər hissələri Replit AI yazacaq

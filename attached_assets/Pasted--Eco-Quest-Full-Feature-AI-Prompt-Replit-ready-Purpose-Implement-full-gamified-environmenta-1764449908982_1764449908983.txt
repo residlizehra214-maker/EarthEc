@@ -1,0 +1,68 @@
+// Eco-Quest Full Feature AI Prompt / Replit-ready
+// Purpose: Implement full gamified environmental platform
+
+/*
+FEATURE PACKAGE:
+
+1. Green Garden (Virtual Ecosystem)
+- Users take real-world eco actions (reduce waste, save water/energy, recycle, plant trees, etc.)
+- Virtual garden grows: flowers bloom, trees grow, birds appear
+- Visual feedback motivates users
+- Connects to points and rewards system
+- Optional: seasonal challenges, rare plants/animals as bonus
+
+2. Daily/Weekly Eco Missions
+- Examples: recycle 1 plastic bottle, save water today, walk/bike instead of driving, plant 1 tree
+- Completing missions gives points, eco-badges, and bonus rewards
+- Keeps users engaged and builds eco-friendly habits
+
+3. Social / Community Features
+- Users can compete or collaborate with friends or other users
+- Leaderboards show rankings and achievements
+- Encourages sharing, collaboration, and friendly competition
+
+4. Eco Mini-Games / Interactive Lessons
+- Sorting waste games, water/energy saving simulations, eco quizzes, interactive environmental sims
+- Engaging and educational: users learn while having fun
+
+5. Real Impact Tracking + Visual Feedback
+- Shows user statistics: how much plastic/paper recycled, CO₂ reduced, trees planted
+- Visual graphs and progress dashboards
+- Reinforces motivation and trust
+
+6. Eco-Educational Content + Chatbot Support
+- Blogs, videos, articles, tips
+- AI chatbot answers questions
+- Chatbot functionality:
+    - Greets users (“Hi! How are you?”) and responds conversationally
+    - Answers eco-related questions
+    - If a random/funny question is asked, gives creative or humorous responses (like ChatGPT)
+    - Always interactive and friendly
+
+7. Collaboration & Real-World Rewards
+- Users can exchange points for real eco-gifts or participate in planting campaigns
+- Encourages real-world impact, not just digital engagement
+- Builds sense of responsibility and community participation
+
+INTEGRATION NOTES:
+- Display Green Garden dashboard on home or gamification page
+- Update garden visuals based on logged eco-actions
+- Integrate daily missions and mini-games with points system
+- Chatbot accessible on all pages (preferably in contact section)
+- Social leaderboard updates in real time
+- Include visual feedback, badges, and notifications for completed actions
+- Optional: analytics for user engagement and popular missions
+*/
+
+// AI Prompt for integration
+const aiIntegrationPrompt = `
+Enhance Eco-Quest with a full gamified environmental experience:
+- Implement 'Green Garden' virtual ecosystem for visual feedback.
+- Add daily and weekly eco missions with points, badges, and rewards.
+- Include social and community features with leaderboards and collaboration.
+- Add interactive mini-games and educational content.
+- Track real-world eco impact with visual dashboards.
+- Integrate an AI chatbot that greets users, answers eco-questions, and reacts creatively to unusual inputs.
+- Enable users to exchange points for real eco-rewards and participate in campaigns.
+- Make the entire experience intuitive, fun, and visually appealing.
+`;

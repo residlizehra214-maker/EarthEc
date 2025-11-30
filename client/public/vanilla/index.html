@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EarthEc — Ekologiya Layihəsi</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <div class="logo">EarthEc <span>🌿</span></div>
+  <button class="mobile-menu-btn">☰</button>
+  <nav class="nav-menu">
+    <a href="#info">Məlumat</a>
+    <a href="#quiz">Quiz</a>
+    <a href="#map">Xəritə</a>
+    <a href="#contact">Əlaqə</a>
+    <a href="#" class="btn-cta">İndi Başla</a>
+  </nav>
+</header>
+
+<div class="hero fade-in">
+  <div class="hero-content">
+    <h1>Planetimizi <span class="highlight">Qoruyaq</span> 🌍</h1>
+    <p>Gələcək nəsillər üçün daha təmiz, daha yaşıl və daha davamlı bir dünya quraq.</p>
+    <div class="hero-buttons">
+      <a href="#info" class="btn-primary">Kəşf Et</a>
+      <a href="#quiz" class="btn-outline">Biliklərini Yoxla</a>
+    </div>
+  </div>
+</div>
+
+<section id="info" class="section fade-in">
+  <div class="container">
+    <h2 class="section-title">Ekoloji <span class="highlight">Məlumatlar</span></h2>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">🌳</div>
+        <h3>Meşələrin Qorunması</h3>
+        <p>Meşələr dünyamızın ağciyərləridir. Onları qorumaq karbon emissiyasını azaldır.</p>
+      </div>
+      <div class="card">
+        <div class="icon">💧</div>
+        <h3>Su Ehtiyatları</h3>
+        <p>Təmiz su həyatın mənbəyidir. Su israfının qarşısını almaq vacibdir.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🌬️</div>
+        <h3>Təmiz Hava</h3>
+        <p>Sənaye tullantılarını azaltmaq hava keyfiyyətini yaxşılaşdırır.</p>
+      </div>
+      <div class="card">
+        <div class="icon">♻️</div>
+        <h3>Təkrar Emal</h3>
+        <p>Tullantıları azaltmaq üçün təkrar emal vacibdir.</p>
+      </div>
+      <div class="card">
+        <div class="icon">☀️</div>
+        <h3>Bərpa Olunan Enerji</h3>
+        <p>Günəş və külək enerjisi gələcəyimizdir.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🌱</div>
+        <h3>Ekoloji Kənd Təsərrüfatı</h3>
+        <p>Torpağın bərəkətini və qida təhlükəsizliyini qoruyaq.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="quiz" class="section fade-in">
+  <div class="container">
+    <h2 class="section-title">Bilik <span class="highlight">Yarışı</span></h2>
+    
+    <div class="quiz-tabs">
+      <button class="tab-btn active" data-tab="forests">Meşələr</button>
+      <button class="tab-btn" data-tab="oceans">Okeanlar</button>
+      <button class="tab-btn" data-tab="energy">Enerji</button>
+    </div>
+
+    <div id="quiz-container">
+      <!-- Quiz content will be injected via JS -->
+    </div>
+  </div>
+</section>
+
+<section id="map" class="section fade-in">
+  <div class="container">
+    <h2 class="section-title">Ekoloji <span class="highlight">Xəritə</span></h2>
+    <div class="map-wrapper">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d39454356.12833682!2d-29.986877280810316!3d10.663544664949855!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1snational%20parks!5e1!3m2!1sen!2saz!4v1732831234567!5m2!1sen!2saz" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section fade-in">
+  <div class="container">
+    <h2 class="section-title">Bizimlə <span class="highlight">Əlaqə</span></h2>
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <div class="info-item">
+          <span class="icon">📧</span>
+          <div>
+            <h3>Email</h3>
+            <p>info@earthec.org</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <span class="icon">📞</span>
+          <div>
+            <h3>Telefon</h3>
+            <p>+994 50 123 45 67</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <span class="icon">📍</span>
+          <div>
+            <h3>Ünvan</h3>
+            <p>Bakı, Azərbaycan</p>
+          </div>
+        </div>
+      </div>
+      <form id="contact-form">
+        <input type="text" placeholder="Ad Soyad" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Mesajınız" rows="5"></textarea>
+        <button type="submit" class="btn-primary full-width">Göndər</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-content">
+    <div class="logo">EarthEc <span>🌿</span></div>
+    <p>© 2025 EarthEc — Bütün hüquqlar qorunur.</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

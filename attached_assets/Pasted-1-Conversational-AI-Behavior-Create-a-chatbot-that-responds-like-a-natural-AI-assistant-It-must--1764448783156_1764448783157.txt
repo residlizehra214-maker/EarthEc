@@ -1,0 +1,106 @@
+1. Conversational AI Behavior
+
+Create a chatbot that responds like a natural AI assistant.
+It must:
+
+Understand user questions
+
+Give different answers every time (no repetition)
+
+Produce context-aware responses
+
+Avoid giving identical template replies
+
+Actively maintain simple conversation flow
+
+2. Greeting & Small Talk System
+
+The chatbot must understand and answer casual, everyday questions such as:
+
+“Hi”, “Hello”
+
+“How are you?”
+
+“What are you doing?”
+
+“Where are you from?”
+
+“Who created you?”
+
+“Tell me something interesting”
+
+“Are you smart?”
+…and similar social interaction questions.
+
+Responses should:
+
+Feel warm and friendly
+
+Sound AI-like, not robotic
+
+Be varied (use multiple answer templates)
+
+3. Environmental Knowledge Mode
+
+The chatbot must answer questions related to:
+
+Carbon footprint
+
+Recycling
+
+Eco-tips
+
+How to earn points in the app
+
+Environmental education
+
+Game mechanics
+…and explain them in simple and clear language.
+
+4. Advanced Dynamic Response Generator
+
+Implement a system that:
+
+Randomizes sentence structure
+
+Adds synonyms or paraphrasing
+
+Uses multiple variants per question type
+so the chatbot does NOT repeat the same reply every time.
+
+5. Contact Page Integration
+
+Place the chatbot directly on the Contact page so that:
+
+Users can easily find it
+
+It assists with support questions
+
+It answers questions about contacting the team
+
+6. “ChatGPT-like Intelligence Layer”
+
+Add a lightweight reasoning module that enables:
+
+Answer generation based on the last 1–3 user messages
+
+Context awareness ("session memory" short-term)
+
+Topic-adaptive reactions
+Goal: The chatbot should behave like a simplified version of ChatGPT.
+
+7. Personality Settings (optional)
+
+The AI assistant may have a gentle, friendly personality but must remain professional.
+
+(Heç bir romantika, heç bir o tərəf-bu tərəf — sadəcə normal AI vibe.)
+
+8. Error Handling
+
+If the chatbot doesn’t understand something, it should reply:
+
+Politely
+
+With a helpful clarifying sentence
+
+Without breaking the conversation
